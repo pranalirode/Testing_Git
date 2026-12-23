@@ -1,0 +1,1 @@
+new add  to cart  feature is tested.
